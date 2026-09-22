@@ -31,6 +31,9 @@ LungRes80 is available for academic research. Please complete the
 using an institutional or educational email address. The download link is sent
 to eligible applicants by email after submission.
 
+**Note:** The **LungRes80 dataset** is released under a CC BY-NC-ND 4.0 license. Commercial use, redistribution and public release of modified or derivative versions of the dataset are prohibited without prior written permission.
+
+
 ### Pretrained checkpoints
 
 The following pretrained resources are required:
