@@ -27,9 +27,8 @@ pip install -r requirements_lungreco.txt
 ### Dataset access
 
 LungRes80 is available for academic research. Please complete the
-[LungRes80 Dataset Application](https://docs.google.com/forms/d/e/1FAIpQLScaFfQdTi9mqJMiBsH6ePlA2yXsDSmMOq45RdAmZMp54HtJWg/viewform?usp=publish-editor)
-using an institutional or educational email address. The download link is sent
-to eligible applicants by email after submission.
+[LungRes80 Dataset Application](https://huggingface.co/datasets/RascalGdd/LungRes80)
+using an institutional or educational email address. After approval, sign in to Hugging Face to download the files.
 
 **Note:** The **LungRes80 dataset** is released under a CC BY-NC-ND 4.0 license. Commercial use, redistribution and public release of modified or derivative versions of the dataset are prohibited without prior written permission.
 
